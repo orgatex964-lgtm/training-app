@@ -7,7 +7,7 @@ from supabase import create_client, Client
 def init_supabase() -> Client:
     # يحاول القراءة من Secrets أولاً، وإن لم يجدها يستخدم القيم المباشرة
     url = st.secrets.get("SUPABASE_URL", "https://amgadiqrqtvsftujnfyw.supabase.co")
-    key = st.secrets.get("SUPABASE_KEY", "sb_secret_6uyezyqdnDhl9eniQKqe-Q_RfKaL6K4")
+    key = st.secrets.get("SUPABASE_KEY", "sb_publishable_7k6ee2-jIKlFfzsYv45z_w_9jd6ubhB")
     return create_client(url, key)
 
 try:
